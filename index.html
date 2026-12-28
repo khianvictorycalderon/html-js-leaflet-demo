@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A simple Leaflet map demo. Click to pin a location."
+    />
+    <title>Vanilla Leaflet Demo</title>
+    <script src="assets/tailwind-3.4.17.js"></script>
+    <script>
+      tailwind.config = { darkMode: "class" };
+    </script>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+  </head>
+  <body
+    class="flex min-h-screen w-screen flex-col items-center justify-center bg-gray-100 px-4 text-gray-900 transition-colors duration-300 dark:bg-gray-950 dark:text-gray-100"
+  >
+    <main class="flex w-full flex-col items-center justify-center">
+      <header class="mb-4 flex w-full max-w-[600px] items-center justify-between">
+        <div>
+          <h1 class="text-2xl font-bold">HTML + JavaScript + Tailwind CSS</h1>
+          <p class="italic text-gray-600 dark:text-gray-400">
+            Leaflet Click Demo
+          </p>
+        </div>
+        <button
+          id="theme-toggle"
+          class="cursor-pointer rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-medium shadow-sm transition hover:bg-gray-50 dark:border-gray-700 dark:bg-gray-800 dark:hover:bg-gray-700"
+          type="button"
+        >
+          🌙 Dark
+        </button>
+      </header>
+
+      <div
+        id="map"
+        class="h-[400px] w-[600px] max-w-full overflow-hidden rounded-lg shadow-lg"
+        aria-label="Interactive map"
+      ></div>
+      <p class="mt-3 text-sm text-gray-500 dark:text-gray-400">
+        Left-click to pin a location • Right-click to remove
+      </p>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="assets/env.config.js"></script>
+    <script src="assets/leaflet.js"></script>
+    <script src="assets/script.js"></script>
+  </body>
+</html>
